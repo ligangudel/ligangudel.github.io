@@ -27,7 +27,7 @@ description: Gang Li works on model post-training for chip design at Architect L
     </div>
   </article>
   <article>
-    <a class="figure" href="images/warc.svg"><img src="images/warc.svg" alt="WARC-Bench test success for Qwen2.5-VL 72B: 37.3% at baseline, 48.3% after SFT, and 52.3% after agentic RLVR"></a>
+    <a class="figure" href="images/warc.svg"><img src="images/warc.svg" alt="WARC-Bench test pass@1 averaged over three runs for Qwen2.5-VL 72B: 37.3% at baseline, 48.3% after SFT, and 52.3% after agentic RLVR"></a>
     <div>
       <h2><a href="https://arxiv.org/abs/2510.09872">WARC-Bench: Web Archive Based Benchmark for GUI Subtask Executions</a></h2>
       <details>

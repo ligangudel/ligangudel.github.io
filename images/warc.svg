@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 168" width="720" height="504" font-family="Arial, sans-serif" font-size="15" fill="#24364b">
-  <title>WARC-Bench · test success</title>
-  <text x="4" y="20">WARC-Bench · test success</text>
+  <title>WARC-Bench · pass@1</title>
+  <desc>Test-set trajectory success rate averaged over three runs (Table 2).</desc>
+  <text x="4" y="20">WARC-Bench · pass@1</text>
   <g transform="translate(4 46)">
     <text>Qwen2.5-VL 72B</text>
     <text x="232" text-anchor="end">37.3%</text>
