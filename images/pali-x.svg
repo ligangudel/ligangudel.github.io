@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="438" viewBox="0 0 240 146" font-family="Arial, sans-serif" font-size="14" fill="#24364b">
+  <title>UI captioning scores from PaLI-X, Table 3</title>
+  <text x="4" y="16">UI captioning · CIDEr</text>
+  <rect x="4" y="27" width="10" height="10" fill="#a2cbee"/>
+  <text x="20" y="37">Prior best</text>
+  <rect x="117" y="27" width="10" height="10" fill="#075ea8"/>
+  <text x="133" y="37">PaLI-X (single-task)</text>
+  <text x="4" y="59">Screen2Words</text>
+  <path stroke="#a2cbee" stroke-width="8" d="M4 69h109.4 M4 119h136.7"/>
+  <path stroke="#075ea8" stroke-width="8" d="M4 84h127.9 M4 134h153.2"/>
+  <text x="120" y="73">109.4</text>
+  <text x="139" y="89">127.9</text>
+  <text x="4" y="109">Widget-Cap</text>
+  <text x="148" y="123">136.7</text>
+  <text x="164" y="139">153.2</text>
+</svg>

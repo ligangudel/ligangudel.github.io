@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 126" width="720" height="378" font-family="Arial, sans-serif" font-size="15" fill="#24364b">
+  <title>WARC-Bench · success rate</title>
+  <text x="4" y="20">WARC-Bench · success rate</text>
+  <g transform="translate(4 46)">
+    <text>SFT</text>
+    <text x="232" text-anchor="end">48.8%</text>
+    <rect y="7" width="232" height="9" fill="#edf4fa"/>
+    <rect y="7" width="113.22" height="9" fill="#498fc8"/>
+  </g>
+  <g transform="translate(4 88)">
+    <text>SFT + RLVR</text>
+    <text x="232" text-anchor="end">52.8%</text>
+    <rect y="7" width="232" height="9" fill="#edf4fa"/>
+    <rect y="7" width="122.50" height="9" fill="#075ea8"/>
+  </g>
+</svg>

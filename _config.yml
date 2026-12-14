@@ -14,10 +14,8 @@ sass:
     sass_dir: _sass
 
 nav:
- - name: "About"
-   link: "/"
  - name: "Resume"
-   link: "resume.pdf"
+   link: "/resume.pdf"
  - name: "LinkedIn"
    link: "https://linkedin.com/in/ligangudel"
  - name: "Google Scholar"
