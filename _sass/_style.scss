@@ -25,6 +25,8 @@ article { padding: 22px 0; font-size: 14px; }
 .figure img { display: block; width: 100%; }
 summary { cursor: pointer; }
 .venue { color: #51647a; }
+.award { white-space: nowrap; }
+.award svg { vertical-align: -2px; }
 .tags { display: inline-block; margin-left: 10px; color: #536d87; font-size: 13px; word-spacing: 4px; }
 .finding { margin: 7px 0; font-size: 15px; }
 .links { gap: 4px 12px; }

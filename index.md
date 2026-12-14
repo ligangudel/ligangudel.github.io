@@ -27,7 +27,7 @@ description: Gang Li works on model post-training for chip design at Architect L
     </div>
   </article>
   <article>
-    <a class="figure" href="images/warc.svg"><img src="images/warc.svg" alt="WARC-Bench success rates for supervised fine-tuning alone and with subsequent reinforcement learning"></a>
+    <a class="figure" href="images/warc.svg"><img src="images/warc.svg" alt="WARC-Bench test success for Qwen2.5-VL 72B: 37.3% at baseline, 48.3% after SFT, and 52.3% after agentic RLVR"></a>
     <div>
       <h2><a href="https://arxiv.org/abs/2510.09872">WARC-Bench: Web Archive Based Benchmark for GUI Subtask Executions</a></h2>
       <details>
@@ -35,7 +35,7 @@ description: Gang Li works on model post-training for chip design at Architect L
         Rishu Garg, Manpreet Kaur, Charlene Y. Lee, Yuezhang Li, Yining Mao, Ignacio Cases, Yanan Xie, and Peng Qi
       </details>
       <div class="venue">ICLR 2026 · Orby AI <span class="tags">#AgenticRL #ComputerUse #MultiStep</span></div>
-      <p class="finding">We trained web agents to handle multi-step subtasks, such as choosing a date, that recur in long-horizon workflows. Adding reinforcement learning with verifiable rewards after supervised fine-tuning raised success from 48.8% to 52.8% across 438 tasks.</p>
+      <p class="finding">We trained web agents to handle multi-step subtasks, such as choosing a date, that recur in long-horizon workflows. On the WARC-Bench test set, Qwen2.5-VL 72B improved from 37.3% at baseline to 48.3% after supervised fine-tuning and 52.3% after reinforcement learning with verifiable rewards.</p>
       <div class="links"><a href="https://arxiv.org/abs/2510.09872">arXiv</a><a href="https://arxiv.org/pdf/2510.09872">PDF</a><a href="https://github.com/sanjari-orb/warc-bench">Code</a></div>
     </div>
   </article>
@@ -57,7 +57,7 @@ description: Gang Li works on model post-training for chip design at Architect L
         <summary>Youwei Liang*, Junfeng He*, Gang Li* et al.</summary>
         Peizhao Li, Arseniy Klimovskiy, Nicholas Carolan, Jiao Sun, Jordi Pont-Tuset, Sarah Young, Feng Yang, Junjie Ke, Krishnamurthy Dj Dvijotham, Katie Collins, Yiwen Luo, Yang Li, Kai J Kohlhoff, Deepak Ramachandran, and Vidhya Navalpakkam
       </details>
-      <div class="venue">CVPR 2024 · Best Paper Award · * Co-first authors <span class="tags">#HumanFeedback #DataCuration</span></div>
+      <div class="venue">CVPR 2024 · <span class="award"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 20 20" fill="#b47a0c"><path d="M4 1h12v4c0 4-2 7-5 8v3h3l1 3H5l1-3h3v-3C6 12 4 9 4 5Z"/><path d="M5 4H1c0 4 2 6 6 6m8-6h4c0 4-2 6-6 6" fill="none" stroke="#b47a0c" stroke-width="1.6"/></svg> Best Paper Award</span> · * Co-first authors <span class="tags">#HumanFeedback #DataCuration</span></div>
       <p class="finding">We collected human feedback on 18,000 generated images, marking flawed regions and identifying prompt words the image missed or misrepresented. We trained a multimodal transformer to predict this feedback and used its predictions to select fine-tuning data.</p>
       <div class="links"><a href="https://arxiv.org/abs/2312.10240">arXiv</a><a href="https://arxiv.org/pdf/2312.10240">PDF</a><a href="https://research.google/blog/rich-human-feedback-for-text-to-image-generation/">Google Research Blog</a></div>
     </div>
