@@ -1,22 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 168" width="720" height="504" font-family="Arial, sans-serif" font-size="15" fill="#24364b">
   <title>CVDP · pass@1</title>
   <text x="4" y="20">CVDP · pass@1</text>
-  <g transform="translate(4 46)">
-    <text>Kimi-K2.5</text>
-    <text x="232" text-anchor="end">48.4%</text>
-    <rect y="7" width="232" height="9" fill="#edf4fa"/>
-    <rect y="7" width="112.29" height="9" fill="#a2cbee"/>
+  <g transform="translate(0 43)">
+    <text x="4">Kimi-K2.5</text>
+    <text x="236" text-anchor="end">48.4%</text>
+    <path d="M16 11H224" stroke="#c8dbec" stroke-width="2"/>
+    <path d="M16 8v6 M120 8v6 M224 8v6" stroke="#7795b1"/>
+    <circle cx="86.72" cy="11" r="5" fill="#0869b8"/>
   </g>
-  <g transform="translate(4 88)">
-    <text>Before curriculum</text>
-    <text x="232" text-anchor="end">52.5%</text>
-    <rect y="7" width="232" height="9" fill="#edf4fa"/>
-    <rect y="7" width="121.80" height="9" fill="#498fc8"/>
+  <g transform="translate(0 81)">
+    <text x="4">Before curriculum</text>
+    <text x="236" text-anchor="end">52.5%</text>
+    <path d="M16 11H224" stroke="#c8dbec" stroke-width="2"/>
+    <path d="M16 8v6 M120 8v6 M224 8v6" stroke="#7795b1"/>
+    <circle cx="172.00" cy="11" r="5" fill="#0869b8"/>
   </g>
-  <g transform="translate(4 130)">
-    <text>After curriculum</text>
-    <text x="232" text-anchor="end">54.5%</text>
-    <rect y="7" width="232" height="9" fill="#edf4fa"/>
-    <rect y="7" width="126.44" height="9" fill="#075ea8"/>
+  <g transform="translate(0 119)">
+    <text x="4">After curriculum</text>
+    <text x="236" text-anchor="end">54.5%</text>
+    <path d="M16 11H224" stroke="#c8dbec" stroke-width="2"/>
+    <path d="M16 8v6 M120 8v6 M224 8v6" stroke="#7795b1"/>
+    <circle cx="213.60" cy="11" r="5" fill="#0869b8"/>
+  </g>
+  <g text-anchor="middle" font-size="13" fill="#49657e">
+    <text x="16" y="153">45%</text>
+    <text x="120" y="153">50%</text>
+    <text x="224" y="153">55%</text>
   </g>
 </svg>
