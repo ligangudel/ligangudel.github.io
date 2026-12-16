@@ -4,7 +4,7 @@ description: Gang Li works on model post-training for chip design at Architect L
 ---
 
 <section class="intro" id="research">
-  <img src="self.jpeg" alt="Gang Li" width="174" height="174">
+  <img src="self.jpeg" alt="Gang Li" width="100" height="100">
   <div>
     <h1>Gang Li</h1>
     <p>I'm interested in making models more intelligent through better recipes for data and training. My work spans multimodal understanding, computer-use agents, and, more recently, chip design. I'm currently at <a href="https://architectlabs.com/">Architect Labs</a>, where I focus on LLM post-training for long-horizon agentic tasks. Before that, I worked at Orby AI, Google Research, and DeepMind.</p>
@@ -37,7 +37,7 @@ description: Gang Li works on model post-training for chip design at Architect L
         <summary>Sanjari Srivastava, <strong>Gang Li</strong>, Cheng Chang et al.</summary>
         Rishu Garg, Manpreet Kaur, Charlene Y. Lee, Yuezhang Li, Yining Mao, Ignacio Cases, Yanan Xie, and Peng Qi
       </details>
-      <div class="venue">ICLR 2026 · Orby AI</div>
+      <div class="venue">ICLR 2026</div>
       <div class="links"><a href="https://arxiv.org/abs/2510.09872">arXiv</a><a href="https://arxiv.org/pdf/2510.09872">PDF</a><a href="https://github.com/sanjari-orb/warc-bench">Code</a></div>
       <p class="finding">We trained web agents on multi-step browser tasks. Qwen2.5-VL 72B improved from 37.3% to 48.3% after supervised fine-tuning and to 52.3% after agentic RL with verifiable rewards.</p>
     </div>
@@ -93,8 +93,8 @@ description: Gang Li works on model post-training for chip design at Architect L
     <div>
       <h3><a href="https://arxiv.org/abs/2305.18565">PaLI-X: On Scaling up a Multilingual Vision and Language Model</a></h3>
       <p>Xi Chen, Josip Djolonga, Piotr Padlewski, et al. (including <strong>Gang Li</strong>)</p>
-      <div class="venue">arXiv 2023</div>
-      <div class="links"><a href="https://arxiv.org/abs/2305.18565">arXiv</a><a href="https://arxiv.org/pdf/2305.18565">PDF</a></div>
+      <div class="venue">CVPR 2024</div>
+      <div class="links"><a href="https://arxiv.org/abs/2305.18565">arXiv</a><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Chen_On_Scaling_Up_a_Multilingual_Vision_and_Language_Model_CVPR_2024_paper.pdf">PDF</a></div>
       <p class="finding">My work on PaLI-X focused on UI understanding. We compared single-task and multitask fine-tuning on <a href="#screen2words">Screen2Words</a> and <a href="#widget">Widget-Cap</a>.</p>
     </div>
   </article>
