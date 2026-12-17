@@ -7,7 +7,7 @@ description: Gang Li works on model post-training for chip design at Architect L
   <img src="self.jpeg" alt="Gang Li" width="100" height="100">
   <div>
     <h1>Gang Li</h1>
-    <p>I'm interested in making models more intelligent through better recipes for data and training. My work spans multimodal understanding, computer-use agents, and, more recently, chip design. I'm currently at <a href="https://architectlabs.com/">Architect Labs</a>, where I focus on LLM post-training for long-horizon agentic tasks. Before that, I worked at Orby AI, Google Research, and DeepMind.</p>
+    <p>I'm interested in making models more intelligent through better recipes for data and training. My work spans multimodal understanding, computer-use agents, and, more recently, chip design. I'm currently at <a href="https://architectlabs.com/">Architect Labs</a>, where I focus on LLM post-training for long-horizon agentic tasks. Before that, I worked at Orby AI (acquired), Google Research, and DeepMind.</p>
     <nav aria-label="Profile links">
       {% for x in site.nav %}
         <a href="{{ x.link | escape }}">{{ x.name }}</a>
@@ -85,7 +85,7 @@ description: Gang Li works on model post-training for chip design at Architect L
       <p>Forrest Huang, <strong>Gang Li</strong>, Tao Li, and Yang Li</p>
       <div class="venue">CHI 2024</div>
       <div class="links"><a href="https://arxiv.org/abs/2310.07023">arXiv</a><a href="https://arxiv.org/pdf/2310.07023">PDF</a></div>
-      <p class="finding">We used LLMs to turn mobile interaction logs into reusable sequences of actions that automate tasks across multiple steps.</p>
+      <p class="finding">We used LLMs to extract over 23,000 reusable macros from 4,189 RICO interaction traces and another 3,389 macros from the Rehearsal dataset.</p>
     </div>
   </article>
   <article data-tags="#VisionLanguage #MultimodalTraining" id="pali-x">
@@ -105,7 +105,7 @@ description: Gang Li works on model post-training for chip design at Architect L
       <p><strong>Gang Li</strong> and Yang Li</p>
       <div class="venue">ICLR 2023</div>
       <div class="links"><a href="https://arxiv.org/abs/2209.14927">arXiv</a><a href="https://arxiv.org/pdf/2209.14927">PDF</a><a href="https://research.google/blog/a-vision-language-approach-for-foundational-ui-understanding/">Google Research Blog</a></div>
-      <p class="finding">Spotlight uses a screenshot and a bounding box to describe individual controls or summarize an entire screen without the app’s view hierarchy.</p>
+      <p class="finding">We developed Spotlight, one of the first foundation models for mobile UI understanding. Using just a screenshot and a bounding box, it can describe individual controls or summarize an entire screen.</p>
     </div>
   </article>
   <article data-tags="#LLMs #FewShotLearning #ComputerUse">
@@ -125,7 +125,7 @@ description: Gang Li works on model post-training for chip design at Architect L
       <p><strong>Gang Li</strong>, Gilles Baechler, Manuel Tragut, and Yang Li</p>
       <div class="venue">CHI 2022</div>
       <div class="links"><a href="https://arxiv.org/abs/2201.04100">arXiv</a><a href="https://arxiv.org/pdf/2201.04100">PDF</a></div>
-      <p class="finding">CLAY cleans mobile UI training data by removing invalid elements from raw layouts and identifying the remaining controls.</p>
+      <p class="finding">We built CLAY to clean mobile UI layouts and classify controls using a dataset of 59,555 human-labeled screens with over 1.36 million UI elements.</p>
     </div>
   </article>
   <article data-tags="#MultimodalData #ScreenUnderstanding" id="screen2words">
@@ -142,10 +142,10 @@ description: Gang Li works on model post-training for chip design at Architect L
     <a class="figure" href="images/widget.png"><img src="images/widget.png" alt="Music player controls captioned as add a new playlist and play song"></a>
     <div>
       <h3><a href="https://aclanthology.org/2020.emnlp-main.443/">Widget Captioning: Generating Natural Language Description for Mobile User Interface Elements</a></h3>
-      <p>Yang Li, <strong>Gang Li</strong>, Luheng He, Jingjie Zheng, Hong Li, and Zhiwei Guan</p>
-      <div class="venue">EMNLP 2020</div>
+      <p>Yang Li*, <strong>Gang Li</strong>*, Luheng He, Jingjie Zheng, Hong Li, and Zhiwei Guan</p>
+      <div class="venue">EMNLP 2020 · * Co-first authors</div>
       <div class="links"><a href="https://aclanthology.org/2020.emnlp-main.443/">ACL Anthology</a><a href="https://aclanthology.org/2020.emnlp-main.443.pdf">PDF</a></div>
-      <p class="finding">We combined image pixels and UI structure to describe what controls do, such as adding a playlist when a user taps a plus icon.</p>
+      <p class="finding">We collected 162,859 human-written captions for 61,285 UI elements and combined image pixels with UI structure to predict what each control does.</p>
     </div>
   </article>
 </section>
