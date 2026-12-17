@@ -7,7 +7,7 @@ description: Gang Li works on model post-training for chip design at Architect L
   <img src="self.jpeg" alt="Gang Li" width="100" height="100">
   <div>
     <h1>Gang Li</h1>
-    <p>I like making models more intelligent through better data and training recipes. My work spans multimodal understanding, computer-use agents, and, more recently, chip design agents. I'm currently at <a href="https://architectlabs.com/">Architect Labs</a>, where I focus on LLM post-training for long-horizon agentic tasks. Before that, I worked at Orby AI (acquired), Google Research, and DeepMind.</p>
+    <p>I enjoy making models more intelligent through better data and training recipes. My work spans multimodal understanding, computer-use agents, and, more recently, chip design agents. I'm currently at <a href="https://architectlabs.com/">Architect Labs</a>, where I focus on LLM post-training for long-horizon agentic tasks. Before that, I worked at Orby AI (acquired), Google Research, and DeepMind.</p>
     <nav aria-label="Profile links">
       {% for x in site.nav %}
         <a href="{{ x.link | escape }}">{{ x.name }}</a>
