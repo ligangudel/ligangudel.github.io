@@ -38,7 +38,7 @@ description: Gang Li works on model post-training for chip design at Architect L
         Rishu Garg, Manpreet Kaur, Charlene Y. Lee, Yuezhang Li, Yining Mao, Ignacio Cases, Yanan Xie, and Peng Qi
       </details>
       <div class="venue">ICLR 2026</div>
-      <div class="links"><a href="https://arxiv.org/abs/2510.09872">arXiv</a><a href="https://arxiv.org/pdf/2510.09872">PDF</a><a href="https://github.com/sanjari-orb/warc-bench">Code</a></div>
+      <div class="links"><a href="https://arxiv.org/abs/2510.09872">arXiv</a><a href="https://arxiv.org/pdf/2510.09872">PDF</a><a class="github" href="https://github.com/sanjari-orb/warc-bench"><img src="images/github.svg" width="14" height="14" alt="">Code</a></div>
       <p class="finding">We trained web agents on multi-step browser tasks. Qwen2.5-VL 72B improved from 37.3% to 48.3% after supervised fine-tuning and to 52.3% after agentic RL with verifiable rewards.</p>
     </div>
   </article>
@@ -61,7 +61,7 @@ description: Gang Li works on model post-training for chip design at Architect L
         Peizhao Li, Arseniy Klimovskiy, Nicholas Carolan, Jiao Sun, Jordi Pont-Tuset, Sarah Young, Feng Yang, Junjie Ke, Krishnamurthy Dj Dvijotham, Katie Collins, Yiwen Luo, Yang Li, Kai J Kohlhoff, Deepak Ramachandran, and Vidhya Navalpakkam
       </details>
       <div class="venue">CVPR 2024 · <span class="award"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 20 20" fill="#b47a0c"><path d="M4 1h12v4c0 4-2 7-5 8v3h3l1 3H5l1-3h3v-3C6 12 4 9 4 5Z"/><path d="M5 4H1c0 4 2 6 6 6m8-6h4c0 4-2 6-6 6" fill="none" stroke="#b47a0c" stroke-width="1.6"/></svg> Best Paper Award</span> · * Co-first authors</div>
-      <div class="links"><a href="https://arxiv.org/abs/2312.10240">arXiv</a><a href="https://arxiv.org/pdf/2312.10240">PDF</a><a href="https://research.google/blog/rich-human-feedback-for-text-to-image-generation/">Google Research Blog</a></div>
+      <div class="links"><a href="https://arxiv.org/abs/2312.10240">arXiv</a><a href="https://arxiv.org/pdf/2312.10240">PDF</a><a href="https://research.google/blog/rich-human-feedback-for-text-to-image-generation/">Google Research Blog</a><a class="github" href="https://github.com/google-research-datasets/richhf-18k"><img src="images/github.svg" width="14" height="14" alt="">Dataset</a></div>
       <p class="finding">We collected detailed feedback on 18,000 generated images and trained a model to flag visual errors and mismatches with the prompt.</p>
     </div>
   </article>
@@ -124,7 +124,7 @@ description: Gang Li works on model post-training for chip design at Architect L
       <h3><a href="https://arxiv.org/abs/2201.04100">Learning to Denoise Raw Mobile UI Layouts for Improving Datasets at Scale</a></h3>
       <p><strong>Gang Li</strong>, Gilles Baechler, Manuel Tragut, and Yang Li</p>
       <div class="venue">CHI 2022</div>
-      <div class="links"><a href="https://arxiv.org/abs/2201.04100">arXiv</a><a href="https://arxiv.org/pdf/2201.04100">PDF</a></div>
+      <div class="links"><a href="https://arxiv.org/abs/2201.04100">arXiv</a><a href="https://arxiv.org/pdf/2201.04100">PDF</a><a class="github" href="https://github.com/google-research-datasets/clay"><img src="images/github.svg" width="14" height="14" alt="">Dataset</a></div>
       <p class="finding">We built CLAY to clean mobile UI layouts and classify controls using a dataset of 59,555 human-labeled screens with over 1.36 million UI elements.</p>
     </div>
   </article>
@@ -134,7 +134,7 @@ description: Gang Li works on model post-training for chip design at Architect L
       <h3><a href="https://arxiv.org/abs/2108.03353">Screen2Words: Automatic Mobile UI Summarization with Multimodal Learning</a></h3>
       <p>Bryan Wang, <strong>Gang Li</strong>, Xin Zhou, Zhourong Chen, Tovi Grossman, and Yang Li</p>
       <div class="venue">UIST 2021</div>
-      <div class="links"><a href="https://arxiv.org/abs/2108.03353">arXiv</a><a href="https://arxiv.org/pdf/2108.03353">PDF</a></div>
+      <div class="links"><a href="https://arxiv.org/abs/2108.03353">arXiv</a><a href="https://arxiv.org/pdf/2108.03353">PDF</a><a class="github" href="https://github.com/google-research-datasets/screen2words"><img src="images/github.svg" width="14" height="14" alt="">Dataset</a></div>
       <p class="finding">We collected over 112,000 human summaries of roughly 22,000 mobile screens to study how models use text, images, and layout to explain what a screen does.</p>
     </div>
   </article>
@@ -144,7 +144,7 @@ description: Gang Li works on model post-training for chip design at Architect L
       <h3><a href="https://aclanthology.org/2020.emnlp-main.443/">Widget Captioning: Generating Natural Language Description for Mobile User Interface Elements</a></h3>
       <p>Yang Li*, <strong>Gang Li</strong>*, Luheng He, Jingjie Zheng, Hong Li, and Zhiwei Guan</p>
       <div class="venue">EMNLP 2020 · * Co-first authors</div>
-      <div class="links"><a href="https://aclanthology.org/2020.emnlp-main.443/">ACL Anthology</a><a href="https://aclanthology.org/2020.emnlp-main.443.pdf">PDF</a></div>
+      <div class="links"><a href="https://aclanthology.org/2020.emnlp-main.443/">ACL Anthology</a><a href="https://aclanthology.org/2020.emnlp-main.443.pdf">PDF</a><a class="github" href="https://github.com/google-research-datasets/widget-caption"><img src="images/github.svg" width="14" height="14" alt="">Dataset</a></div>
       <p class="finding">We collected 162,859 human-written captions for 61,285 UI elements and combined image pixels with UI structure to predict what each control does.</p>
     </div>
   </article>
