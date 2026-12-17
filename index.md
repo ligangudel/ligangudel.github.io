@@ -43,7 +43,7 @@ description: Gang Li works on model post-training for chip design at Architect L
     </div>
   </article>
   <article data-tags="#LLMAgents #SkillLearning #ContinualLearning" id="polyskill">
-    <a class="figure" href="images/polyskill.png"><img src="images/polyskill.png" alt="Search, cart, and checkout skills shared across three shopping websites"></a>
+    <a class="figure" href="images/polyskill.png"><img src="images/polyskill-preview.png" alt="Search, cart, and checkout skills shared across three shopping websites"></a>
     <div>
       <h3><a href="https://arxiv.org/abs/2510.15863">PolySkill: Learning Generalizable Skills Through Polymorphic Abstraction for Continual Learning</a></h3>
       <p>Simon Yu, <strong>Gang Li</strong>, Weiyan Shi, and Peng Qi</p>
